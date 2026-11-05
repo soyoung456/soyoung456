@@ -39,6 +39,7 @@ Major in Data Science & Department of Statistics
 | 2026.01 - 2026.01 | 시장 자동 모니터링 시스템 at goorm (Intern) | Data / AI | JavaScript |
 | 2026.03 - 2027.01 | 컬러 심리 타로 서비스, falette | Frontend | React |
 | 2026.03 - 2027.01 | 사회적 행동 도움 서비스, MindLog | Frontend | Flutter |
+| 2026.11 - 2027.01 | 아이트래킹 기반 카카오 아지트 화면 배치 최적화 | Data / AI | Python |
 
 #### Achievement
 - ⭐ 2024 숙명여대 DACOS 제2회 데이터톤 참가
