@@ -18,6 +18,7 @@ Major in Data Science & Department of Statistics
   <img src="https://img.shields.io/badge/tailwindcss-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
 </div>
 <div>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=Next.js&logoColor=white">
   <img src="https://img.shields.io/badge/flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
   <img src="https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white">
 </div>
@@ -39,7 +40,7 @@ Major in Data Science & Department of Statistics
 | 2026.01 - 2026.01 | 시장 자동 모니터링 시스템 at goorm (Intern) | Data / AI | JavaScript |
 | 2026.03 - 2027.01 | 컬러 심리 타로 서비스, falette | Frontend | React |
 | 2026.03 - 2027.01 | 사회적 행동 도움 서비스, MindLog | Frontend | Flutter |
-| 2026.11 - 2027.01 | 아이트래킹 기반 카카오 아지트 화면 배치 최적화 | Data / AI | Python |
+| 2026.11 - 2027.01 | 아이트래킹 기반 올리브영 앱 스킨스캔 배치 최적화 | Data / AI | Python |
 
 #### Achievement
 - ⭐ 2024 숙명여대 DACOS 제2회 데이터톤 참가
